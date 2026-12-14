@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "slug": "r2-test",
+  "displayName": "R2 test",
+  "purpose": "Throwaway project to test the R2 bucket opt-in",
+  "collectsPersonalData": false,
+  "quota": {
+    "pods": 12,
+    "cpu": "6",
+    "memory": "5Gi",
+    "ephemeralStorage": "11Gi",
+    "storage": "3Gi",
+    "persistentVolumeClaims": 3
+  },
+  "deployTarget": "cloudflare",
+  "objectStorage": true,
+  "createdOn": "2026-12-14"
+}
